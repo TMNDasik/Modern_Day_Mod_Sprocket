@@ -276,7 +276,15 @@ The more information you provide, the easier it is to reproduce and fix the issu
 
 ## Development
 
-Modern Day Mod is still actively developed.
+Modern Day Mod development is temporarily on hold due to a few technical issues that need to be addressed.
+
+Please note that this does not mean the project has been abandoned. Development is simply being paused for the time being while we work through these issues.
+
+We still intend to continue working on Modern Day Mod and bring you further updates in the future.
+
+Thank you for your patience, understanding, and continued support.
+
+Modern Day Mod Development Team
 
 Future updates may include:
 
