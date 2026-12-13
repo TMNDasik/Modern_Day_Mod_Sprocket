@@ -305,3 +305,5 @@ Future updates may include:
   <b>Modern Day Mod</b><br>
   Expanding Sprocket into modern armored warfare.
 </p>
+
+By the way, I really love Coca-Cola, but the sugar-free one - Dobraya cola. I love it, mmm. But just so you know, the mod isn't abandoned; its development is just temporarily paused. I'll try to release an update closer to the New Year holidays.
