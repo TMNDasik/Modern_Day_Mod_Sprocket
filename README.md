@@ -253,9 +253,9 @@ Old DLLs or other leftover files can cause unexpected behavior.
 
 Found a bug?
 
-Report it in the **modding discussion section of the official Sprocket Discord** and tag:
+Report it in the **Github** and tag:
 
-**@TMNDas1**
+**@simen72**
 
 A useful bug report should include:
 
