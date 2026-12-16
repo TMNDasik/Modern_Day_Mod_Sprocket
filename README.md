@@ -1,6 +1,6 @@
 <p align="center">
-  🌐 <b>Language / Язык</b><br>
-  <a href="./README.md">🇬🇧 English</a> | <a href="./README_RU.md">🇷🇺 Русский</a>
+  <b>Language / Язык</b><br>
+  <a href="./README.md">English</a> | <a href="./README_RU.md">Русский</a>
 </p>
 
 ---
@@ -18,22 +18,45 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Game-Sprocket-2f3136" alt="Sprocket">
-  <img src="https://img.shields.io/badge/Loader-BepInEx-5b5bd6" alt="BepInEx">
-  <img src="https://img.shields.io/badge/Update-1.1-blue" alt="Update 1.1">
-  <img src="https://img.shields.io/badge/Status-Active%20Development-orange" alt="Active Development">
+  <img src="https://img.shields.io/badge/Loader-BepInEx%206-5b5bd6" alt="BepInEx 6">
+  <img src="https://img.shields.io/badge/Update-1.2-blue" alt="Update 1.2">
+  <img src="https://img.shields.io/badge/Release-Bug%20Fix-success" alt="Bug Fix">
+  <img src="https://img.shields.io/badge/Experimental-Supported-success" alt="Experimental Supported">
+  <img src="https://img.shields.io/badge/Status-Maintenance-orange" alt="Maintenance">
+</p>
+
+<p align="center">
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix"><b>Download v1.2</b></a>
+  &nbsp; | &nbsp;
+  <a href="#installation"><b>Installation</b></a>
+  &nbsp; | &nbsp;
+  <a href="#controls"><b>Controls</b></a>
+  &nbsp; | &nbsp;
+  <a href="#troubleshooting"><b>Troubleshooting</b></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/issues"><b>Report a Bug</b></a>
 </p>
 
 ---
 
-!!**Guys**, when you report any issues with our **Modern Day Mod** in the Discord chat, please attach the **LogOutput.log** file from the **Sprocket\BepInEx** folder so we can identify the exact cause of the problem and fix it!!
+> [!IMPORTANT]
+> **Modern Day Mod v1.2 is now available!**
+>
+> This update addresses previously reported bugs and restores compatibility with both the Release and Experimental branches of Sprocket.
 
-The Wheels mod is currently in an experimental state. You may experience FPS drops on maps with a large number of wheeled vehicles.
+> [!CAUTION]
+> **Always attach your `LogOutput.log` file when reporting issues.**
+>
+> You can find it in `Sprocket\BepInEx\LogOutput.log`.
+>
+> This applies to reports submitted through both GitHub and Discord. Without this file, identifying the exact cause of an issue can be significantly more difficult.
 
-If you notice significant FPS drops, try disabling tire physics. This might help, but we can't guarantee it.
-
-There may also be bugs related to the wheels. We're working on improving the mod and bringing it to a fully playable state.
-
-If you encounter any issues with our mods, please always attach the LogOutput.log file from Sprocket\BepInEx so we can identify and fix the problem.
+> [!WARNING]
+> **The Wheels system is still experimental.**
+>
+> You may experience FPS drops, unexpected behavior, or stability issues, particularly on maps containing large numbers of wheeled vehicles.
+>
+> If you experience significant performance issues, try disabling tire physics.
 
 ---
 
@@ -41,36 +64,134 @@ If you encounter any issues with our mods, please always attach the LogOutput.lo
 
 **Modern Day Mod** is a large-scale gameplay expansion for **Sprocket** focused on modern armored warfare.
 
-It expands the game with modern vehicle systems, weapons, ammunition, protection technologies, powertrain mechanics, visual effects, sounds and quality-of-life improvements.
+It expands the game with modern vehicle systems, weapons, ammunition, protection technologies, powertrain mechanics, visual effects, sounds, and quality-of-life improvements.
 
 The goal is to give builders more freedom when creating modern armored vehicles while adding more depth to how those vehicles behave and fight in combat.
 
-> [!IMPORTANT]
-> Modern Day Mod is under active development. Features may be changed, reworked, temporarily disabled or replaced in future updates.
-
-> [!WARNING]
-> **Game crashes while loading the main menu?**
->
-> Install `SprocketInteropFix.dll` into:
->
-> ```text
-> Sprocket/BepInEx/patchers
-> ```
+Modern Day Mod includes individual components that allow players to customize their experience, from standalone wheeled vehicle systems to a complete modern warfare expansion.
 
 ---
 
-## What's New in Update 1.1
+## What's New in Update 1.2
 
-**Update 1.1** brings back two highly requested systems and adds new options for vehicle design, aiming and combat effects.
+### Bug Fix & Compatibility Update
 
-- **Gun stabilizer returns** - stabilization is available again.
-- **Thermal vision returns, improved** - the thermal imaging system is back with improvements.
-- **Wheels added** - new possibilities for wheeled vehicle builds.
-- **Hydraulic suspension added** - another suspension system for vehicle designs.
-- **Cartridge case ejection added** - autocannons and machine guns can now eject spent casings.
-- **Panoramic sight added** - a new sighting option for modern vehicles.
-- **Bug fixes** - various issues have been addressed.
-- **And more** - additional improvements and refinements throughout the mod.
+**Update 1.2** focuses primarily on resolving existing issues, improving stability, and maintaining compatibility with recent Sprocket updates.
+
+### Game Compatibility
+
+- Updated support for Sprocket v0.2.56.3 (Release).
+- Updated support for Sprocket v0.2.57.1 (Experimental).
+- Updated internal game references and API integrations.
+- Addressed compatibility issues introduced by recent game updates.
+- Updated vehicle drivetrain and editor compatibility.
+- Replaced several unavailable Unity rendering and audio methods.
+
+### Gun Stabilizer
+
+- Fixed camera drift when switching between stabilization and thermal sight modes.
+- Improved camera rotation handling.
+- Fixed conflicts between independent camera controls.
+
+### Thermal Sight
+
+- Fixed compatibility issues with older vehicle blueprints.
+- Improved handling of legacy sight configurations.
+- Fixed camera rotation restrictions when stabilization is active.
+- Improved compatibility with existing thermal sight presets.
+
+### Sound Overhaul
+
+- Fixed firing sounds sometimes remaining active after firing stopped.
+- Fixed sound playback issues during rapid firing sequences.
+- Improved audio playback and interruption handling.
+- Updated audio compatibility with recent game versions.
+
+### Combat Effects
+
+- Addressed missing explosion sounds.
+- Improved integration between visual effects and audio systems.
+
+### Wheels
+
+- Added tire cleanliness settings.
+- Updated compatibility with recent drivetrain changes.
+- Updated integration with the vehicle movement system.
+
+### Additional Changes
+
+- Updated shared audio handling across multiple mods.
+- Improved compatibility between individual mod components.
+- Updated internal references for both supported game branches.
+- Performed additional compatibility and regression checks.
+
+**[View the complete v1.2 release](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix)**
+
+---
+
+<details>
+<summary><b>Previous Update — v1.1</b></summary>
+
+### Update 1.1
+
+Update 1.1 brought back two highly requested systems and introduced new options for vehicle design, aiming, and combat effects.
+
+- **Gun stabilizer** — stabilization was restored.
+- **Thermal vision** — the thermal imaging system returned with improvements.
+- **Wheels** — new possibilities for wheeled vehicle designs.
+- **Hydraulic suspension** — additional suspension options for vehicle designs.
+- **Cartridge case ejection** — autocannons and machine guns can eject spent casings.
+- **Panoramic sight** — an additional sighting option for modern vehicles.
+- Various bug fixes and gameplay improvements.
+
+</details>
+
+---
+
+## Downloads
+
+Modern Day Mod is available in five different packages, allowing you to choose between the complete experience and individual components.
+
+| Package | Description | Download |
+|---|---|---|
+| **Full Edition** | All main features, Wheels, Combat Effects, and Sound Overhaul | [MDFull.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDFull.zip) |
+| **Lite Edition** | Main gameplay features and Wheels without additional combat effects and sounds | [MDLite.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDLite.zip) |
+| **Wheels** | Standalone wheeled vehicle system | [MDWheels.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDWheels.zip) |
+| **Sound Overhaul** | Standalone sound replacement package | [MDSoundOverhaul.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDSoundOverhaul.zip) |
+| **Combat Effects** | Standalone visual effects replacement package | [MDCombatEffects.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDCombatEffects.zip) |
+
+### Additional Files
+
+| File | Description | Download |
+|---|---|---|
+| **SprocketInteropFix** | Compatibility patch for certain startup and main menu crashes | [SprocketInteropFix.dll](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/SprocketInteropFix.dll) |
+
+### Which Edition Should I Download?
+
+| Feature | Full Edition | Lite Edition |
+|---|:---:|:---:|
+| Modern Day gameplay systems | Yes | Yes |
+| Active Protection System | Yes | Yes |
+| Modern ammunition | Yes | Yes |
+| Gun stabilizer | Yes | Yes |
+| Thermal vision | Yes | Yes |
+| Panoramic sight | Yes | Yes |
+| Wheels | Yes | Yes |
+| Hydraulic suspension | Yes | Yes |
+| Gas turbine engines | Yes | Yes |
+| Transmission improvements | Yes | Yes |
+| Vehicle materials | Yes | Yes |
+| In-game Mod Manager | Yes | Yes |
+| Combat Effects | Yes | No |
+| Sound Overhaul | Yes | No |
+
+> [!NOTE]
+> Wheels are already included in both Full and Lite editions.
+>
+> Combat Effects and Sound Overhaul are already included in Full Edition and can be installed separately alongside Lite Edition.
+
+> [!IMPORTANT]
+> Do not install Full Edition and Lite Edition simultaneously.
 
 ---
 
@@ -78,30 +199,35 @@ The goal is to give builders more freedom when creating modern armored vehicles 
 
 ### Combat Systems
 
-- **APS - Active Protection System**
-- **EO countermeasure system**
+- **APS — Active Protection System**
+- **Electro-optical countermeasure system**
 - **ATGMs**
 - **Unguided rockets**
 - **Autoloaders**
 - Loading mechanisms
-- Loading belts / ammunition feed systems
+- Loading belts and ammunition feed systems
 - Smoke deployment
 - Fire suppression
 - Additional combat-related mechanics
 
 ### Sights & Fire Control
 
-- **Gun stabilizer** - restored in Update 1.1
-- **Improved thermal vision** - restored in Update 1.1
-- **Panoramic sight** - added in Update 1.1
+- **Gun stabilizer**
+- **Thermal imaging**
+- **Panoramic sight**
+- Night vision
+- Laser rangefinder
+- Adjustable sight configurations
+- Customizable zoom settings
+- Additional fire control functionality
 
 ### Ammunition
 
 Modern Day Mod expands Sprocket with additional modern ammunition types and projectile concepts.
 
-- **HE** - High Explosive
-- **HEAT** - High Explosive Anti-Tank
-- **APFSDS** - Armor-Piercing Fin-Stabilized Discarding Sabot
+- **HE** — High Explosive
+- **HEAT** — High Explosive Anti-Tank
+- **APFSDS** — Armor-Piercing Fin-Stabilized Discarding Sabot
 - Long-rod penetrators
 - Sub-caliber ammunition
 
@@ -109,28 +235,33 @@ Modern Day Mod expands Sprocket with additional modern ammunition types and proj
 
 - **Gas turbine engines**
 - **Gear shifting system**
-- **Wheels** - added in Update 1.1
-- **Hydraulic suspension** - added in Update 1.1
+- **Wheeled vehicle system**
+- **Hydraulic suspension**
 - Additional drivetrain behavior
-- New materials
-- Various vehicle-system improvements
+- Adjustable vehicle handling
+- Custom vehicle materials
+- Tire physics and customization
+- Additional vehicle-system improvements
 
 ### Effects & Audio
 
-- **Cartridge case ejection for autocannons and machine guns** - added in Update 1.1
-- New fire effects
-- New explosion effects
-- New sounds
+- **Cartridge case ejection for autocannons and machine guns**
+- Custom fire effects
+- Custom explosion effects
+- Custom combat sounds
+- Additional particle effects
 - Improved combat feedback
-- Additional visual effects
+- Additional visual and audio effects
 
 ### Interface & Quality of Life
 
 - Redesigned main menu
-- In-game mod manager
-- Bug fixes and stability improvements
-- Various gameplay improvements
-- Quality-of-life tweaks
+- In-game Mod Manager
+- Configurable mod settings
+- Customizable controls
+- Additional vehicle designer categories
+- Gameplay improvements
+- Quality-of-life improvements
 
 ---
 
@@ -156,37 +287,118 @@ Modern Day Mod expands Sprocket with additional modern ammunition types and proj
 
 Modern Day Mod requires **BepInEx Unity IL2CPP x64**.
 
-Recommended build:
+| Requirement | Recommended Version |
+|---|---|
+| Sprocket Release | v0.2.56.3 |
+| Sprocket Experimental | v0.2.57.1 |
+| Mod Loader | BepInEx 6.0.0-be.788 |
+| Architecture | Windows x64 |
+| Runtime | Unity IL2CPP |
 
-**BepInEx 6.0.0-be.788**
-
-https://builds.bepinex.dev/projects/bepinex_be/788/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.788%2B5b766a3.zip
+**[Download BepInEx 6.0.0-be.788](https://builds.bepinex.dev/projects/bepinex_be/788/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.788%2B5b766a3.zip)**
 
 > [!NOTE]
-> Using this exact BepInEx build is recommended because the mod is developed and tested around it.
+> We recommend using this exact BepInEx build because Modern Day Mod is developed and tested around it.
 
 ### 1. Install BepInEx
 
-1. Download the BepInEx build linked above.
-2. Open the Sprocket installation directory through Steam:
-   **Sprocket -> Properties -> Installed Files -> Browse**
-3. Extract all files from the BepInEx archive directly into the root Sprocket folder.
-4. Launch Sprocket and wait until the main menu appears.
-5. Close the game.
+1. Download the recommended BepInEx build linked above.
+2. Open your Steam Library.
+3. Right-click Sprocket.
+4. Select **Properties → Installed Files → Browse**.
+5. Extract all files from the BepInEx archive directly into the root Sprocket folder.
+6. Launch Sprocket and wait until the main menu appears.
+7. Close the game.
 
 On first launch, BepInEx automatically creates the required folders and files.
 
 ### 2. Install Modern Day Mod
 
-Place the Modern Day Mod files inside:
+1. Download your preferred edition from the [Downloads](#downloads) section.
+2. Open the downloaded ZIP archive.
+3. Extract its contents directly into the root Sprocket installation folder.
+4. Merge the `BepInEx` folders when prompted.
+5. Launch Sprocket normally.
+
+The mod files should be located inside:
 
 ```text
-Sprocket/BepInEx/plugins
+Sprocket/BepInEx/plugins/
 ```
 
-Then launch Sprocket normally.
+Your installation should look similar to this:
 
-If everything is installed correctly, Modern Day Mod should load automatically through BepInEx.
+```text
+Sprocket/
+├── BepInEx/
+│   ├── config/
+│   ├── core/
+│   ├── interop/
+│   ├── patchers/
+│   │   └── SprocketInteropFix.dll
+│   └── plugins/
+│       ├── MDActiveProtection.dll
+│       ├── MDCombatEffects.dll
+│       ├── MDDriveTuning.dll
+│       ├── MDGunStabilizer.dll
+│       ├── MDHydropneumatic.dll
+│       ├── MDModMenu.dll
+│       ├── MDMunitions.dll
+│       ├── MDPowertrain.dll
+│       ├── MDShowroomMenu.dll
+│       ├── MDSoundOverhaul.dll
+│       ├── MDThermalSight.dll
+│       ├── MDVehicleMaterials.dll
+│       ├── MDWheels.dll
+│       ├── ModernDay.dll
+│       └── Associated asset folders
+├── Sprocket_Data/
+└── Sprocket.exe
+```
+
+The example above shows Full Edition with the additional compatibility patch installed.
+
+> [!IMPORTANT]
+> Always extract the associated asset folders alongside the DLL files.
+>
+> Missing asset bundles, sound files, or other resources may prevent individual mod components from functioning correctly.
+
+### 3. Install SprocketInteropFix
+
+If Sprocket crashes during startup or while loading the main menu, install the compatibility patch.
+
+1. [Download SprocketInteropFix.dll](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/SprocketInteropFix.dll).
+2. Open your Sprocket installation directory.
+3. Navigate to `BepInEx/patchers/`.
+4. Place the downloaded DLL file inside the folder.
+5. Restart the game.
+
+```text
+Sprocket/BepInEx/patchers/SprocketInteropFix.dll
+```
+
+> [!WARNING]
+> SprocketInteropFix must be placed inside the `patchers` folder. Placing it inside `plugins` will prevent it from working correctly.
+
+---
+
+## Updating from Previous Versions
+
+We strongly recommend performing a clean installation when updating to **Modern Day Mod v1.2**.
+
+1. Close Sprocket completely.
+2. Open your Sprocket installation directory.
+3. Navigate to `BepInEx/plugins/`.
+4. Remove previous Modern Day Mod DLLs and their associated asset folders.
+5. Download the latest version of your preferred edition.
+6. Extract the new archive into the root Sprocket directory.
+7. Update SprocketInteropFix if necessary.
+8. Launch the game.
+
+> [!CAUTION]
+> Outdated DLLs, duplicate plugins, and leftover asset bundles may cause crashes, missing functionality, or unexpected behavior.
+>
+> When removing previous versions, make sure you preserve unrelated mods, personal blueprints, and any configuration files you wish to keep.
 
 ---
 
@@ -194,7 +406,7 @@ If everything is installed correctly, Modern Day Mod should load automatically t
 
 | Key | Action |
 |---|---|
-| `F11` | Open Mod Manager |
+| `F11` | Open or close Mod Manager |
 | `G` | Smoke |
 | `R` | Reload |
 | `E` | Up |
@@ -202,100 +414,260 @@ If everything is installed correctly, Modern Day Mod should load automatically t
 | `H` | TDA |
 | `6` | Fire Suppression |
 
-> Controls and their behavior may change as development continues.
+> [!NOTE]
+> Some controls depend on the currently selected vehicle, installed components, and individual mod settings.
+>
+> Additional controls and configuration options are available through the in-game settings and Mod Manager.
 
 ---
 
 ## Compatibility
 
+### Supported Game Versions
+
+| Sprocket Version | Branch | Status |
+|---|---|---|
+| v0.2.56.3 | Release | Supported |
+| v0.2.57.1 | Experimental | Supported |
+
+All five downloadable packages use the same files for both supported branches.
+
+You do not need to download a separate edition when switching between these supported game versions.
+
+> [!NOTE]
+> Compatibility checks have been performed against both supported versions.
+>
+> Future Sprocket updates may introduce changes that require additional mod updates.
+
+### Compatibility with Other Mods
+
 > [!CAUTION]
 > **Modern Day Mod is currently incompatible with the Cold War mod.**
 
-Using both mods at the same time may cause errors, broken functionality or crashes.
+Using both mods simultaneously may cause errors, broken functionality, or crashes.
 
-Compatibility with other mods is not guaranteed. When reporting a bug, always mention any additional mods you have installed.
+Compatibility with other third-party mods is not guaranteed.
+
+When reporting an issue, always mention any additional mods you have installed.
+
+---
+
+## Experimental Wheels System
+
+The Wheels system allows players to create wheeled vehicles within Sprocket, expanding vehicle design possibilities beyond traditional tracked vehicles.
+
+The system is still experimental and may contain unresolved issues.
+
+### Known Limitations
+
+- **Performance** — Large numbers of wheeled vehicles may cause significant FPS drops.
+- **Tire Physics** — Tire simulation may increase CPU usage.
+- **Vehicle Handling** — Some vehicle configurations may exhibit unexpected handling behavior.
+- **Stability** — Certain wheel-related issues are still being investigated.
+- **Game Updates** — Changes to Sprocket's vehicle physics may affect existing functionality.
+
+### Performance Recommendations
+
+If you experience significant FPS drops, try the following:
+
+- Disable tire physics in the Wheels settings.
+- Reduce the number of wheeled vehicles on the map.
+- Test the same scenario using fewer vehicles.
+- Temporarily disable other performance-intensive mods.
+- Try Lite Edition if additional visual and audio effects are affecting performance.
+
+Results may vary depending on your hardware, vehicle designs, and scenario complexity.
+
+We plan to continue improving the performance, stability, and overall functionality of the Wheels system.
 
 ---
 
 ## Troubleshooting
 
-Before reporting a problem, make sure that:
+<details>
+<summary><b>Game crashes during startup or while loading the main menu</b></summary>
 
-- BepInEx is installed correctly
-- You are using the recommended BepInEx build
-- Sprocket has been launched at least once after installing BepInEx
-- Modern Day Mod files are located inside `BepInEx/plugins`
-- Old files from previous Modern Day Mod versions have been removed
-- Your current Sprocket version is compatible with the mod
-- Conflicting mods are disabled
+1. Make sure you are using the recommended BepInEx version.
+2. Remove outdated Modern Day Mod files.
+3. Install the latest SprocketInteropFix patch.
+4. Check for conflicting third-party mods.
+5. Verify your Sprocket installation through Steam if necessary.
 
-If the game crashes while loading the main menu, install:
+**[Download SprocketInteropFix.dll](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/SprocketInteropFix.dll)**
 
-```text
-SprocketInteropFix.dll
-```
-
-into:
+Installation directory:
 
 ```text
-Sprocket/BepInEx/patchers
+Sprocket/BepInEx/patchers/
 ```
 
-### Problems after updating?
+</details>
 
-Completely remove the previous version of Modern Day Mod before installing the new version.
+<details>
+<summary><b>Mods are missing or do not load</b></summary>
 
-Old DLLs or other leftover files can cause unexpected behavior.
+- Make sure BepInEx is installed correctly.
+- Verify that you are using BepInEx Unity IL2CPP x64.
+- Launch Sprocket at least once after installing BepInEx.
+- Verify that the mod DLLs are inside `BepInEx/plugins/`.
+- Check that you have extracted all required asset folders.
+- Make sure the required components are enabled in Mod Manager.
+- Check `LogOutput.log` for errors.
+
+</details>
+
+<details>
+<summary><b>Missing sounds or visual effects</b></summary>
+
+- Make sure you have installed Full Edition or the corresponding standalone package.
+- Verify that the Sound Overhaul and Combat Effects asset folders are present.
+- Check that all sound files and asset bundles were extracted correctly.
+- Make sure the corresponding mods are enabled.
+- Remove any outdated versions of the affected components.
+
+Lite Edition does not include Sound Overhaul or Combat Effects by default.
+
+</details>
+
+<details>
+<summary><b>Low FPS or performance issues</b></summary>
+
+- Try disabling tire physics.
+- Reduce the number of wheeled vehicles.
+- Test the game using Lite Edition.
+- Temporarily disable other third-party mods.
+- Check whether the issue occurs on multiple maps and scenarios.
+
+When reporting performance issues, include your hardware specifications and approximate FPS.
+
+</details>
+
+<details>
+<summary><b>Problems after updating</b></summary>
+
+Completely remove the previous Modern Day Mod DLLs and associated asset folders before reinstalling the latest version.
+
+Old files may cause unexpected behavior, compatibility issues, and crashes.
+
+Make sure you have downloaded the correct release and that your current Sprocket version is supported.
+
+</details>
+
+<details>
+<summary><b>Where can I find LogOutput.log?</b></summary>
+
+Open your Sprocket installation directory through Steam and navigate to:
+
+```text
+Sprocket/BepInEx/LogOutput.log
+```
+
+Reproduce the issue, close the game, and attach the resulting log file to your bug report.
+
+</details>
 
 ---
 
-## Bug Reports
+## Bug Reports & Support
 
-Found a bug?
+Found a bug, experienced a crash, or encountered unexpected behavior?
 
-Report it in the **Github** and tag:
+**[Report an issue on GitHub](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/issues)**
 
-**@simen72**
+You can also contact **@simen72** when reporting an issue.
 
-A useful bug report should include:
+> [!CAUTION]
+> **Always include your `LogOutput.log` file when reporting problems.**
+>
+> Log file location:
+>
+> ```text
+> Sprocket/BepInEx/LogOutput.log
+> ```
+>
+> Please attach the log from the session in which the issue occurred.
 
-- A clear description of the problem
-- What you were doing when it happened
-- Steps to reproduce the bug
-- Whether the issue happens consistently
-- Your Sprocket version
-- Any other installed mods
-- BepInEx console logs
-- Screenshots or video if possible
+### What Should a Bug Report Include?
 
-Reports such as *"it doesn't work"* without logs or additional information are extremely difficult to investigate.
+- A clear description of the problem.
+- What you were doing when the issue occurred.
+- Steps to reproduce the problem.
+- Whether the issue happens consistently.
+- Your Sprocket version.
+- Your current game branch.
+- Your Modern Day Mod version.
+- Your installed edition or standalone packages.
+- Any additional third-party mods.
+- Your `LogOutput.log` file.
+- Screenshots or video recordings, if possible.
 
-The more information you provide, the easier it is to reproduce and fix the issue.
+### Bug Report Template
+
+```text
+Sprocket Version:
+Game Branch:
+Modern Day Mod Version:
+Installed Edition:
+Additional Mods:
+
+Issue Description:
+
+Steps to Reproduce:
+1.
+2.
+3.
+
+Expected Behavior:
+
+Actual Behavior:
+
+Does the issue occur consistently?
+
+Additional Information:
+
+Screenshots / Video:
+
+LogOutput.log:
+```
+
+The more information you provide, the easier it is for us to reproduce, investigate, and resolve the issue.
 
 ---
 
-## Development
+## Development Status
 
-Modern Day Mod development is temporarily on hold due to a few technical issues that need to be addressed.
+**Modern Day Mod development is currently in a maintenance phase.**
 
-Please note that this does not mean the project has been abandoned. Development is simply being paused for the time being while we work through these issues.
+Update 1.2 focuses on resolving previously reported issues and maintaining compatibility with recent Sprocket updates.
 
-We still intend to continue working on Modern Day Mod and bring you further updates in the future.
+Development of major new features remains temporarily on hold while we address existing technical difficulties and improve the stability of current systems.
 
-Thank you for your patience, understanding, and continued support.
+The project has not been abandoned.
 
-Modern Day Mod Development Team
+We still intend to continue developing Modern Day Mod, improving existing features, and introducing additional functionality in future updates.
 
-Future updates may include:
+### Future Plans
 
-- New weapons
-- New ammunition
-- New vehicle systems
-- Improvements to existing mechanics
-- Expanded modern combat systems
-- Additional effects and sounds
-- Reworked features
-- More quality-of-life improvements
+Potential future updates may include:
+
+- New weapons and ammunition.
+- Additional vehicle systems.
+- Improvements to existing gameplay mechanics.
+- Expanded modern combat systems.
+- Additional visual effects and sounds.
+- Improvements to wheeled vehicle physics.
+- Performance optimizations.
+- Reworked existing features.
+- Additional customization options.
+- Further quality-of-life improvements.
+
+These plans are subject to change depending on development progress, technical limitations, and future Sprocket updates.
+
+Thank you for your patience, feedback, bug reports, and continued support.
+
+**Modern Day Mod Development Team**
+
+---
 
 <p align="center">
   <img width="520" alt="Modern Day Mod" src="https://github.com/user-attachments/assets/38312c41-0d80-407f-acee-629da19647ce" />
@@ -306,4 +678,10 @@ Future updates may include:
   Expanding Sprocket into modern armored warfare.
 </p>
 
-By the way, I really love Coca-Cola, but the sugar-free one - Dobraya cola. I love it, mmm. But just so you know: the mod isn't abandoned, its development is just temporarily paused. I'll try to release an update closer to the New Year holidays. I really hope I won't be lazy again and will update the mod. Well, it's more about some problems than laziness. But don't be upset: I'll try to actively support the mod after the New Year. Happy upcoming holidays, everyone!!!
+<p align="center">
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix">Latest Release</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/issues">Bug Reports</a>
+  &nbsp; | &nbsp;
+  <a href="#modern-day-mod">Back to Top</a>
+</p>
