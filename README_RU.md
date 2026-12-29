@@ -19,14 +19,16 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Игра-Sprocket-2f3136" alt="Sprocket">
   <img src="https://img.shields.io/badge/Загрузчик-BepInEx%206-5b5bd6" alt="BepInEx 6">
-  <img src="https://img.shields.io/badge/Обновление-1.2-blue" alt="Обновление 1.2">
+  <img src="https://img.shields.io/badge/Обновление-1.2.1-blue" alt="Обновление 1.2.1">
   <img src="https://img.shields.io/badge/Релиз-Bug%20Fix-success" alt="Исправление ошибок">
   <img src="https://img.shields.io/badge/Experimental-Поддерживается-success" alt="Поддержка Experimental">
   <img src="https://img.shields.io/badge/Статус-Техническая%20поддержка-orange" alt="Техническая поддержка">
 </p>
 
 <p align="center">
-  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix"><b>Скачать v1.2</b></a>
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/v1.2.1"><b>Скачать v1.2.1</b></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix"><b>Отдельные моды v1.2</b></a>
   &nbsp; | &nbsp;
   <a href="#установка"><b>Установка</b></a>
   &nbsp; | &nbsp;
@@ -40,9 +42,9 @@
 ---
 
 > [!IMPORTANT]
-> **Modern Day Mod v1.2 уже доступен!**
+> **Modern Day Mod v1.2.1 уже доступен!**
 >
-> Обновление исправляет ранее обнаруженные ошибки и восстанавливает совместимость как с релизной, так и с экспериментальной веткой Sprocket.
+> В Full и Lite исправлено вращение башни на силуэте техники в левом нижнем углу экрана.
 
 > [!CAUTION]
 > **При сообщении о любых проблемах обязательно прикладывайте файл `LogOutput.log`.**
@@ -71,6 +73,15 @@
 Modern Day Mod состоит из отдельных компонентов, позволяющих настроить игру под собственные предпочтения. Вы можете установить только систему колёс или полноценный комплект модификаций.
 
 ---
+
+## Что нового в обновлении 1.2.1
+
+В **Munitions 1.27.5** исправлена ошибка #6. На некоторых машинах, включая RETRA-47-EVO-3-A, башня на схеме замирала или отображалась как часть корпуса.
+
+Теперь силуэт отслеживает поворот основной башни, даже если на ней есть вторая поворотная установка. Если при повторной загрузке модели игра временно не передаёт данные о башне, панель сохраняет её подвижный слой.
+
+<details>
+<summary><b>Предыдущее обновление — v1.2</b></summary>
 
 ## Что нового в обновлении 1.2
 
@@ -127,6 +138,8 @@ Modern Day Mod состоит из отдельных компонентов, п
 
 **[Перейти к полному описанию обновления v1.2](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix)**
 
+</details>
+
 ---
 
 <details>
@@ -154,8 +167,8 @@ Modern Day Mod доступен в пяти различных варианта�
 
 | Версия | Описание | Скачать |
 |---|---|---|
-| **Full Edition** | Все основные функции, колёса, Combat Effects и Sound Overhaul | [MDFull.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDFull.zip) |
-| **Lite Edition** | Основные игровые механики и колёса без дополнительных боевых эффектов и звуков | [MDLite.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDLite.zip) |
+| **Full Edition** | Все основные функции, колёса, Combat Effects и Sound Overhaul | [MDFull.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/v1.2.1/MDFull.zip) |
+| **Lite Edition** | Основные игровые механики и колёса без дополнительных боевых эффектов и звуков | [MDLite.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/v1.2.1/MDLite.zip) |
 | **Wheels** | Отдельная система колёсной техники | [MDWheels.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDWheels.zip) |
 | **Sound Overhaul** | Отдельная модификация звукового сопровождения | [MDSoundOverhaul.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDSoundOverhaul.zip) |
 | **Combat Effects** | Отдельная модификация визуальных эффектов | [MDCombatEffects.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDCombatEffects.zip) |
@@ -384,7 +397,9 @@ Sprocket/BepInEx/patchers/SprocketInteropFix.dll
 
 ## Обновление с предыдущих версий
 
-При переходе на **Modern Day Mod v1.2** мы настоятельно рекомендуем выполнить чистую установку модификации.
+**Если у вас уже установлена v1.2**, закройте игру и замените только `Sprocket/BepInEx/plugins/MDMunitions.dll` файлом из архива Full или Lite версии **v1.2.1**. Остальные файлы не изменились.
+
+При переходе с более ранних версий рекомендуем выполнить чистую установку.
 
 1. Полностью закройте Sprocket.
 2. Откройте папку установленной игры.
@@ -638,7 +653,7 @@ LogOutput.log:
 
 **В настоящее время Modern Day Mod находится на этапе технической поддержки.**
 
-Обновление 1.2 направлено на устранение ранее обнаруженных ошибок и обеспечение совместимости с последними обновлениями Sprocket.
+В обновлении 1.2.1 исправлено отображение башни на панели техники.
 
 Разработка крупных новых функций временно приостановлена, пока мы решаем существующие технические проблемы и работаем над стабильностью текущих систем.
 
@@ -679,7 +694,9 @@ LogOutput.log:
 </p>
 
 <p align="center">
-  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix">Последнее обновление</a>
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/v1.2.1">Последнее обновление</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix">v1.2</a>
   &nbsp; | &nbsp;
   <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/issues">Сообщить об ошибке</a>
   &nbsp; | &nbsp;

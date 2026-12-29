@@ -19,14 +19,16 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Game-Sprocket-2f3136" alt="Sprocket">
   <img src="https://img.shields.io/badge/Loader-BepInEx%206-5b5bd6" alt="BepInEx 6">
-  <img src="https://img.shields.io/badge/Update-1.2-blue" alt="Update 1.2">
+  <img src="https://img.shields.io/badge/Update-1.2.1-blue" alt="Update 1.2.1">
   <img src="https://img.shields.io/badge/Release-Bug%20Fix-success" alt="Bug Fix">
   <img src="https://img.shields.io/badge/Experimental-Supported-success" alt="Experimental Supported">
   <img src="https://img.shields.io/badge/Status-Maintenance-orange" alt="Maintenance">
 </p>
 
 <p align="center">
-  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix"><b>Download v1.2</b></a>
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/v1.2.1"><b>Download v1.2.1</b></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix"><b>Standalone mods v1.2</b></a>
   &nbsp; | &nbsp;
   <a href="#installation"><b>Installation</b></a>
   &nbsp; | &nbsp;
@@ -40,9 +42,9 @@
 ---
 
 > [!IMPORTANT]
-> **Modern Day Mod v1.2 is now available!**
+> **Modern Day Mod v1.2.1 is now available!**
 >
-> This update addresses previously reported bugs and restores compatibility with both the Release and Experimental branches of Sprocket.
+> Full and Lite now include a fix for turret rotation on the vehicle silhouette in the lower-left corner of the HUD.
 
 > [!CAUTION]
 > **Always attach your `LogOutput.log` file when reporting issues.**
@@ -71,6 +73,15 @@ The goal is to give builders more freedom when creating modern armored vehicles 
 Modern Day Mod includes individual components that allow players to customize their experience, from standalone wheeled vehicle systems to a complete modern warfare expansion.
 
 ---
+
+## What's New in Update 1.2.1
+
+**Munitions 1.27.5** fixes issue #6. On some vehicles, including the RETRA-47-EVO-3-A, the turret in the top-down view could freeze or appear as part of the hull.
+
+The silhouette now tracks the main turret even when it carries a second rotating mount. If turret data is temporarily unavailable during a refresh, the panel keeps the working turret layer.
+
+<details>
+<summary><b>Previous Update — v1.2</b></summary>
 
 ## What's New in Update 1.2
 
@@ -127,6 +138,8 @@ Modern Day Mod includes individual components that allow players to customize th
 
 **[View the complete v1.2 release](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix)**
 
+</details>
+
 ---
 
 <details>
@@ -154,8 +167,8 @@ Modern Day Mod is available in five different packages, allowing you to choose b
 
 | Package | Description | Download |
 |---|---|---|
-| **Full Edition** | All main features, Wheels, Combat Effects, and Sound Overhaul | [MDFull.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDFull.zip) |
-| **Lite Edition** | Main gameplay features and Wheels without additional combat effects and sounds | [MDLite.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDLite.zip) |
+| **Full Edition** | All main features, Wheels, Combat Effects, and Sound Overhaul | [MDFull.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/v1.2.1/MDFull.zip) |
+| **Lite Edition** | Main gameplay features and Wheels without additional combat effects and sounds | [MDLite.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/v1.2.1/MDLite.zip) |
 | **Wheels** | Standalone wheeled vehicle system | [MDWheels.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDWheels.zip) |
 | **Sound Overhaul** | Standalone sound replacement package | [MDSoundOverhaul.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDSoundOverhaul.zip) |
 | **Combat Effects** | Standalone visual effects replacement package | [MDCombatEffects.zip](https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/download/Bug-Fix/MDCombatEffects.zip) |
@@ -384,7 +397,9 @@ Sprocket/BepInEx/patchers/SprocketInteropFix.dll
 
 ## Updating from Previous Versions
 
-We strongly recommend performing a clean installation when updating to **Modern Day Mod v1.2**.
+**Already using v1.2?** Close Sprocket and replace only `Sprocket/BepInEx/plugins/MDMunitions.dll` with the file from either **v1.2.1** archive. All other files are unchanged.
+
+For versions older than v1.2, we recommend a clean installation.
 
 1. Close Sprocket completely.
 2. Open your Sprocket installation directory.
@@ -638,7 +653,7 @@ The more information you provide, the easier it is for us to reproduce, investig
 
 **Modern Day Mod development is currently in a maintenance phase.**
 
-Update 1.2 focuses on resolving previously reported issues and maintaining compatibility with recent Sprocket updates.
+Update 1.2.1 fixes turret rotation on the vehicle panel.
 
 Development of major new features remains temporarily on hold while we address existing technical difficulties and improve the stability of current systems.
 
@@ -679,7 +694,9 @@ Thank you for your patience, feedback, bug reports, and continued support.
 </p>
 
 <p align="center">
-  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix">Latest Release</a>
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/v1.2.1">Latest Release</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/releases/tag/Bug-Fix">v1.2</a>
   &nbsp; | &nbsp;
   <a href="https://github.com/TMNDasik/Modern_Day_Mod_Sprocket/issues">Bug Reports</a>
   &nbsp; | &nbsp;
